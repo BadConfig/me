@@ -151,6 +151,89 @@
       text-overflow: ellipsis;
     }
 
+    /* Mobile layout */
+    @media (max-width: 700px) {
+      body {
+        padding: 6px;
+        font-size: 14px;
+        line-height: 1.45;
+      }
+
+      .desktop,
+      .window,
+      .grid,
+      .panel,
+      .group {
+        min-width: 0;
+      }
+
+      .title-bar {
+        min-height: 28px;
+        padding-left: 8px;
+      }
+
+      .title-bar-text,
+      h1,
+      h2,
+      p,
+      li,
+      a {
+        overflow-wrap: anywhere;
+      }
+
+      .window-body { padding: 6px; }
+
+      .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+      }
+
+      .panel { padding: 0; }
+
+      .group {
+        margin-bottom: 8px;
+        padding: 8px;
+      }
+
+      h1 { font-size: 20px; }
+      h2 { font-size: 15px; }
+
+      h2 .mono {
+        display: block;
+        margin-top: 2px;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      li {
+        margin: 5px 0;
+      }
+
+      .badge {
+        margin: 3px 4px 3px 0;
+        padding: 4px 8px;
+        font-size: 12px;
+      }
+
+      .badge a {
+        display: block;
+        margin: -4px -8px;
+        padding: 4px 8px;
+      }
+
+      .status-bar {
+        gap: 2px;
+        padding: 2px;
+      }
+
+      .status-seg {
+        min-width: 0;
+        padding-inline: 3px;
+      }
+    }
+
     /* Print tweaks */
     @media print {
       body { background: #fff; }
